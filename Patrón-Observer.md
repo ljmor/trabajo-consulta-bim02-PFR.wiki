@@ -14,3 +14,11 @@ Algo importante a destacar es que el observador solo recibe un aviso de que hay 
 <br>
 
 <img src="https://thepowerups-learning.com/wp-content/uploads/2021/03/observer-pattern.jpg" width="600">
+
+<br>
+<br>
+<br>
+
+**Obtenido de:**
+
+https://thepowerups-learning.com/patrones-de-diseno-observer/
