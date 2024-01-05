@@ -17,3 +17,13 @@
 * Falta de soporte: Debido a que la programación reactiva es relativamente nueva, todavía hay una falta de soporte en comparación con otras formas de programación más establecidas. Esto significa que los desarrolladores pueden tener dificultades para encontrar una amplia gama de documentación y recursos útiles si necesitan ayuda para construir aplicaciones con programación reactiva.
 * Mayor costo en memoria: Este paradigma es más costoso en memoria, porque requiere mayor espacio en memoria para almacenar los flujos de datos (ya que se basa en flujos a lo largo del tiempo).
 * Mayor complejidad de depuración: Debido a la naturaleza asincrónica de la programación reactiva, la depuración de errores puede ser más compleja. El seguimiento de flujos de datos y eventos puede resultar difícil y requerir herramientas y técnicas especiales para facilitar la identificación y resolución de problemas.
+
+<br>
+<br>
+
+### Obtenido de:
+
+- https://www.proscont.com/ventajas-y-desventajas-de-programacion-reactiva/#desventajas_de_programacion_reactiva
+- http://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
+- https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/
+- https://apiumhub.com/es/tech-blog-barcelona/beneficios-arquitectura-reactiva-casos-de-uso/
